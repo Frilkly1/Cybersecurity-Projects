@@ -15,6 +15,6 @@ traditional CTF style challenges (OSINT, Rev, Forensics, PWN, Web, Crypto).\
 https://cyberforce.energy.gov/cyberforce-competition/ - if you would like to read more
 
 
-Contained in this repo are some of the materials we created while competing last year (C-Suite and vulnerability document).\
+Contained in this folder are some of the materials we created while competing last year (C-Suite and vulnerability document).\
 Sadly, I cannot post the CTFs I solved, as the DOE specifically asked participants not to upload their CTFs nor create write-ups.
 Following suite, I also cannot discuss the more intimate details about some of what we did during the on-site portion of the competition.
